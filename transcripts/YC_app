@@ -1,0 +1,172 @@
+How long have the founders known one another and how did you meet? Have any of the founders not met in person?
+We've known each other for about 1.5 years. We met through Buildspace in September 2024, when we started chatting online about starting a hacker house in SF for Buildspace alumni.
+
+We both came to SF and met in person at Founders Inc in December 2024.
+
+In February 2025, we co-founded Capi House, the first hacker house for immigrant founders in SF. We got a shoutout from Business Insider as one of the best hacker houses in SF.
+Check it out https://www.capi.house/
+
+After closing Capi House in July, we started Studio South SF in mid-August 2025, where we made launch videos for companies like Manus, Composio, and South Park Commons.
+Check it out: https://studiosouthsf.com/
+
+In December 2025, we started Zhavia Labs, where we began exploring AI frontiers in design and programming. In the last few months, we've built 4-5 products.
+
+Check it out: https://www.zhavialabs.com/
+
+We live together and share ownership of two companies and a living room.
+Who writes code, or does other technical work on your product? Was any of it done by a non-founder? Please explain.
+Chris focuses more on the code, Ebaad is more interested in talking to users and GTM.
+
+Both come from a coding background and occasionally switch between tasks.
+Are you looking for a cofounder?
+No, already have one.
+Founder Video
+Company
+Company name
+Zhavia labs, Inc
+Describe what your company does in 50 characters or less.
+An interface for managing coding agents
+Company URL, if any
+https://www.zhavialabs.com/
+Demo Video
+Please provide a link to the product, if any.
+Unanswered
+Unanswered
+What is your company going to make? Please describe your product and what it does or will do.
+We're building Selene, an interface that lets developers manage their coding agents, the specs that drive them, and the context they depend on. Instead of juggling terminal sessions and scattered .md files, developers organize their agents into teams, assign skills, and manage planning docs from one place.
+Where do you live now, and where would the company be based after YC?
+We live 10 mins away from YC. We can take the T and come see you in person if you like.
+Explain your decision regarding location.
+Ebaad took a loan to pay for his flights and hostel to come to SF.
+
+Chris drove all the way from Indianapolis and slept for 5 days in a car in SF
+
+We both made these decisions independently when we both came here for Buildspace IRL S5.
+Progress
+How far along are you?
+Currently, we are building Selene, an interface for managing coding agents and their context.
+
+Last week, we were building an agent for precise UI edits. When we showed it to people, it didn't solve a burning problem that developers felt every day. So we asked them what exact problems they were facing. They told us about struggling to manage and tame multiple coding agents (we talk more about it in the Idea section).
+
+That was Friday. In two days, we built a rough prototype and showed it to two new people who started paying us $50/month to solve this problem.
+
+We're iterating with them now. The prototype has a long way to go.
+How long have each of you been working on this? How much of that has been full-time? Please explain.
+Ebaad has been experimenting part-time for 3 months and 1 month full-time.
+Chris has been experimenting part-time for 4 months and 1 month full-time.
+
+We occasionally take commissions for https://studiosouthsf.com/, making launch videos to pay bills.
+What tech stack are you using, or planning to use, to build this product? Include AI models and AI coding tools you use.
+Electron
+Claude's code harness
+Claude code API
+Ai SDK 6 (Vercel)
+Ai Gateway(Vercel)
+Optional: attach a coding agent session you're particularly proud of.
+Unanswered
+Are people using your product?
+Yes
+How many active users or customers do you have? How many are paying? Who is paying you the most, and how much do they pay you?
+We have 2 users paying 50/month and helping us iterate on the features for the product, and have been giving us feedback.
+Do you have revenue?
+no
+If you are applying with the same idea as a previous batch, did anything change? If you applied with a different idea, why did you pivot and what did you learn from the last idea?
+Unanswered
+If you have already participated or committed to participate in an incubator, "accelerator" or "pre-accelerator" program, please tell us about it.
+Ebaad Founders inc pre accelerator batch (Coldstart). W24
+Chris Founders inc pre accelerator batch (Shipit). S25
+Idea
+Why did you pick this idea to work on? Do you have domain expertise in this area? How do you know people need what you're making?
+We talked to 20+ programmers (mostly new developer founders) around San Francisco at different accelerators and coffee shops.
+
+Here's what we found.
+
+Almost 90% used Claude Code paired with Plan mode, with some sort of .md file in the mix.
+
+Here is what some of them said
+
+- "I have a hard time taming my agent."
+- "I don't read coding files anymore." (different from reading code inside chat)
+- Everyone uses Plan mode in Claude Code or Cursor.
+- People want to use skills, MCPs, and new updates coming out, but have a hard time integrating them into their workflow.
+- 80% of people don't use versioning, worktrees, or know about traditional programming practices.
+- Newer coders were initially afraid of the terminal.
+
+
+One power user had 30+ .md files to manage, not just for their agents, but for market research. He sometimes has to spend a whole day updating and cleaning them. "We call it the Great Cleanup of February." (River)
+
+Developers are spending more time writing specifications and managing context than writing code, especially after models like Opus 4.5.
+
+(SemiAnalysis: "Claude Code Is the Inflection Point" newsletter.semianalysis.com/p/claude-code-is-the-inflection-point)
+Who are your competitors? What do you understand about your business that they don't?
+"There is nothing noble in being superior to your fellow man; true nobility is being superior to your former self." — Hemingway
+
+But in all seriousness, market forces trump nobility 100 out of 100 times.
+
+Other competitors to watch: Conductor IDE and 1Code by 21st Dev. Both are operating at the same layer we are — building the abstraction above traditional IDEs and Claude Code.
+
+The biggest value isn't just giving each agent its own chat window. It's helping developers set up their projects correctly, manage their context files, and surface the right skills and tools for their workflow."
+
+Based on their specific projects
+- Recommend agents and better separation of concerns
+- Surfacing relevant skills and MCP tools that they can access
+- integrate new tools and practices in their workflows.
+
+Allow them to maintain context and later refer to it wherever.
+- Refer to skills and planning files across chats.
+
+That's the gap. That's where we win against our immediate competitors.
+How do or will you make money? How much could you make?
+Now: $20-50/month per developer.
+
+Indie developers and solo devs managing coding agents. Thousands of potential users right now, growing fast as agent usage explodes.
+
+Next, sell to teams and companies. $30-50/seat/month. Engineering teams of 10-100+ managing fleets of agents.
+
+Long term, we're seeing hints of something bigger. People are integrating Claude Code with their local files, building context on top of context.
+
+I use Claude Code to read my journals and write weekly plans.
+
+My friend uses it to make market research plans that feed into planning docs for coding, then uses the same context to do outreach.
+
+The context compounds.
+
+The ability to manage that context and push it through the workflows you create with Claude can unlock knowledge work that leaves tools like n8n and Lindy (which don't have access to my personal context or allow me to refer freely in my file system) obsolete.
+
+This is one dimension of what people have been calling personal software. Everything will boil down to writing code.
+
+Right now, the system is messy.
+
+An abstraction that allows people to not just write code but manage knowledge work can be a huge billion-dollar opportunity.
+
+"One tool to rule them all"
+Which category best applies to your company?
+Developer Tools
+If you had any other ideas you considered applying with, please list them. One may be something we've been waiting for. Often when we fund people it's to do something they list here and not in the main application.
+Really liked the idea for Cursor for Product Managers (Request for startups)
+
+I think the whole process of making software will converge into a vertically integrated stack. We have seen some of our friends doing market research in Claude code that directly feeds into the code they write. If you can make it more cohesive, e.g, granola integration and an accessible AI with a beloved kanban board, it can go far.
+Equity
+Have you formed ANY legal entity yet?
+yes
+Please list all legal entities you have and in what state or country each was formed (e.g. Delaware C Corp, Mexican SAPI, Singapore Pvt Ltd, etc.).
+Zhavia Labs, Inc (formed in delaware US)
+Please describe the breakdown of the equity ownership in percentages among the founders, employees and any other stockholders. If there are multiple founders, be sure to give the equity ownership of each founder and founder title (e.g. CEO).
+Chris 50% / Ebaad 50%
+Have you taken any investment yet?
+no
+Are you currently fundraising?
+no
+Curious
+What convinced you to apply to Y Combinator? Did someone encourage you to apply? Have you been to any YC events?
+Taranjeet (mem0 S24)
+Pranjali (slashy YC S25)
+Haz (pally YC S25)
+
+Sammika and Sid (IRIS YC F25) made their launch video, and we also met Grey Baker, a great actor, btw.
+
+How did you hear about Y Combinator?
+Podcasts, Friend, and our insecurities to fill a hole from the past.
+Batch Preference
+What batch do you want to apply for?
+current

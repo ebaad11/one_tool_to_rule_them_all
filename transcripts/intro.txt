@@ -1,0 +1,22 @@
+We interviewed 20 founders in San Francisco and found one crazy thing.
+They're all running parallel coding agents.
+And when you run six cloud code instances, you get a total nightmare.
+Hundreds of stale MD files agents writing on top of each other and the merge conflicts
+Chris, oh my god, what do you say about that?
+That is why we're building Celine.
+Celine is a coding agent that runs a one level about individual instances.
+It gives each coding instance the right context.
+It gives your recommendations on what skills and employees to use.
+And it also resolves any much context.
+Currently we have two paying customers paying us $50 a month.
+We're flying to Adon Law, iterate with them before we generally open this.
+Previously, I was a CEO of a wife-winning Dominion before that.
+I did research in watching environments for robots.
+I was the head of E-learning at an E-learning startup where we helped companies
+like lovable, manners, lindy, host their academies.
+We've been working together for the last one year on various projects like an immigrant
+founder collective, but studio to help startups make videos and also some products in design
+and AI.
+Oh, yeah.
+Hope you like our application and hope to see you in the spring.
+Okay, bye bye.

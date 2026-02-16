@@ -1,0 +1,35 @@
+Hey, basically lay on top of your core instances.
+You can look at the files in your project.
+You can look at what skills you have and you can also interact with the terminal directly.
+But this special thing is the coordinator which allows you to spawn plot core instances
+and control their behavior.
+So I'm going to ask Celine to create three core instances and ask them to do the same
+thing and then we will compare the results and we will choose one to merge back into the
+main branch.
+So I'll ask Celine to create three instances of plot and then ask them to do the same thing
+in a different way, which has to create a rainy file for my project.
+I'm giving it pretty simple because I do want to contain everything in this video.
+But you can see Celine is looking through our project and trying to see what files already
+there in there and now it's thinking about what are the different workers to instance.
+So it's creating three work trees.
+That means three copies of this project and spawning three workers with a prompt.
+So you can see on the right that we have one tech writer, a user guide and then something
+dev focused.
+So if I go and click on these workers, I'm actually put into cloud.
+It's a little bit janky here, but this is actually cloud working here.
+So it's reading all the files on my project.
+If I want to interact with this, I can always interrupt cloud through this terminal or I could
+even ask Celine to interrupt on my part.
+Let's see, I don't want a dev focused one.
+So I can say we move the dev focused worker and Celine will easily just kill a worker
+or it's starting to list the workers and then we'll just kill the worker if you don't want
+one.
+So it bugged out here.
+But it's fine.
+So those are the three some features of Celine.
+Celine helps you to manage many cloud instances through a chat base interface.
+You can also add scales and other stuff in Celine, which will show up on this skill section.
+So that's the demo for now.
+We will be adding a lot of features soon, which will allow you to create complex swarms
+of agents and teams and solve very, I would say, challenging problems in your code base.
+So thank you all for your time and bye-bye.
